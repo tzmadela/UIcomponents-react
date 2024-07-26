@@ -77,16 +77,15 @@ To self-assign a task, follow these steps:
 
 #### Branching and Workflow
 
-- **Branch Creation**: For each component or feature, create a new branch from the `main` branch.
-   - Example: `git checkout -b feature/button-component`
+- **Branch Creation**: Within a self-assigned task, create a new branch using the following convention: `feature-<author>/<task-name>` (all lower cased).
 
-- **Commit Styles**: Use clear and descriptive commit messages that follow these styles:
-   - **Feature**: For adding a new feature or component.
+- **Commit Styles**: When commiting, use clear and descriptive commit messages that follow these styles:
+   - **Feature**: For adding a new component.
      - Example: `git commit -m "Add Button component"`
    - **Bug Fix**: For fixing a bug.
      - Example: `git commit -m "Fix styling issue in DropdownMenu"`
    - **Refactor**: For refactoring existing code without changing functionality.
-     - Example: `git commit -m "Refactor Button component for improved performance"`
+     - Example: `git commit -m "Refactor Text component for improved performance"`
        
 #### Steps Upon Finishing a Component
 
