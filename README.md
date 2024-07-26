@@ -22,11 +22,24 @@ Clone the repository from GitHub:
 git clone https://github.com/Botlhale-AI/UI-components.git
 cd UI-components
 ```
-Install dependencies:
+
+Create React app:
+
+```bash
+npx create-react-app app
+```
+
+Go into app directory:
+
+```bash
+cd app
+```
+Installing dependencies:
 
 ```bash
 yarn install <dependency-name>
 ```
+For now, we won't be using `package.json` for managing dependencies. Dependencies can be found inside `requirements.txt`
 
 ### Development
 
