@@ -98,12 +98,13 @@ To self-assign a task, follow these steps:
 
 #### Additional Guidelines
 
-- **Coding Standards**: Adhere to our established coding conventions and patterns. You can find these on C
+- **Coding Standards**: Adhere to our coding/workflow conventions and patterns established above.
+
 - **Collaboration**: Communicate openly and respectfully with other contributors. Seek guidance or clarification as needed.
 
+Thank you for contributing to the UI components library! Your efforts are valued in enhancing our internal tools and systems. If you have any questions or need assistance, don't hesitate to reach out to the team lead overseeing the project <neo@botlhale.ai>.
 
-Thank you for contributing to the UI components library! Your efforts are valued in enhancing our internal tools and systems. If you have any questions or need assistance, don't hesitate to reach out to the team lead overseeing the project <sange@botlhale.ai>.
-
+## Licence
 * Copyright © Botlhale AI Pty Ltd 2024 - All Rights Reserved
 * Unauthorised copying of this file, via any medium is strictly prohibited
 * Proprietary and confidential
