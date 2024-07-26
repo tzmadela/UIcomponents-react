@@ -64,6 +64,17 @@ The development roadmap for this project includes:
 
 To ensure smooth collaboration and maintain code quality, please follow these guidelines:
 
+We'll be using the `UI components` project for creating, assigning and tracking tasks. 
+Each task is associated with a kanban item found on the project `backlog`.
+
+#### Task assignment
+
+To self-assign a task, follow these steps:
+
+- Convert the task into an issue.
+- Assign yourself to the task.
+- Link the task to a new or existing branch, depending on the task.
+
 #### Branching and Workflow
 
 - **Branch Creation**: For each component or feature, create a new branch from the `main` branch.
