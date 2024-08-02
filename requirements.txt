@@ -1,0 +1,3 @@
+@craftjs/core
+tailwindcss@latest
+@headlessui/react 
