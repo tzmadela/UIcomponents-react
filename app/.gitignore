@@ -22,11 +22,5 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-# Exclude
-
-app/public
-
-# But include the src directory
-!src/
 
 
